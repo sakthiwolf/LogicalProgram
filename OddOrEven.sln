@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37301.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OddOrEven", "OddOrEven.csproj", "{41C81287-3489-4392-9E53-801154CEF7D0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{41C81287-3489-4392-9E53-801154CEF7D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{41C81287-3489-4392-9E53-801154CEF7D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{41C81287-3489-4392-9E53-801154CEF7D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{41C81287-3489-4392-9E53-801154CEF7D0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BF621A10-173B-414E-8655-5D9BC1BBDA0B}
+	EndGlobalSection
+EndGlobal
